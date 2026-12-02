@@ -32,7 +32,7 @@
 
 ## À propos
 
-- En Master Informatique — **Parcours Génie Logiciel** (alternance), Université de Montpellier
+- En Master Informatique — **Parcours Génie Logiciel** , Université de Montpellier
 - Bases solides en **architecture logicielle, systèmes distribués, Symfony**
 - **IA appliquée** (RAG, LLM, LangChain)
 - En apprentissage : **Design Patterns, microservices, Docker Compose**
