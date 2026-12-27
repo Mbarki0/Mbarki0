@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/index-dark.svg">
-  <img src="assets/index-light.svg" width="100%" alt="Mohammed M’Barki, signature animée inspirée d’un index vectoriel.">
+  <img src="assets/index-light.svg" width="100%" alt="Mohammed M’Barki">
 </picture>
 
 # Génie logiciel et systèmes distribués
