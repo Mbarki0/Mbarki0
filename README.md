@@ -1,136 +1,50 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" />
-  
-  <h3>Bonjour, je suis <strong>Mohammed</strong>, ravi de vous voir ici.</h3>
-  
-  <a href="https://www.linkedin.com/in/mohammed-m-barki-248005204/">
-    <img src="https://img.shields.io/badge/LinkedIn-Contact-blue?style=flat-square&logo=linkedin"/>
-  </a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/index-dark.svg">
+  <img src="assets/index-light.svg" width="100%" alt="Mohammed M’Barki, signature animée inspirée d’un index vectoriel.">
+</picture>
 
-<br/>
+# Génie logiciel et systèmes distribués
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Outfit&size=28&pause=1000&color=307D29&center=true&vCenter=true&width=650&lines=Etudiant+en+Master+Genie+Logiciel;Developpeur+Full-Stack+%7C+Symfony+%7C+TypeScript;Architectures+Distribuees+%26+Systemes;IA+Appliquee+(RAG+%2F+LLM);Ing%C3%A9nieur+Logiciel" alt="Typing SVG" />
-</div>
+Je suis **Mohammed M’Barki**, étudiant en master informatique, parcours Génie logiciel, à l’Université de Montpellier. Je développe des applications full-stack et je travaille sur la recherche dans les documents, les communications réseau et l’intégration de modèles d’IA.
 
-<br/>
+**[Portfolio](https://mbarki0.github.io/Portfolio/)** · [LinkedIn](https://www.linkedin.com/in/mohammed-m-barki-248005204/) · [E-mail](mailto:mohammedmbarki960@gmail.com)
 
-<div align="center">
-<a href="https://www.linkedin.com/in/mohammed-m-barki-248005204/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:mohammedmbarki960@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://mbarki0.github.io/Portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-2C3E50?style=for-the-badge&logo=todoist&logoColor=white"/>
-</a>
-</div>
+## Projets sélectionnés
 
----
+### Assistant RAG pour la Ligue des champions
 
-## À propos
+Un projet personnel qui permet de poser des questions sur l’histoire et les statistiques de la Ligue des champions à partir de documents officiels de l’UEFA. Le notebook associe une recherche dans les PDF avec ChromaDB, un modèle Zephyr 7B et une interface Gradio.
 
-- En Master Informatique — **Parcours Génie Logiciel** , Université de Montpellier
-- Bases solides en **architecture logicielle, systèmes distribués, Symfony**
-- **IA appliquée** (RAG, LLM, LangChain)
-- En apprentissage : **Design Patterns, microservices, Docker Compose**
-- Demandez moi : Symfony · architecture applicative · systèmes distribués · TypeScript · RAG/LLM
-- Centres d'intérêt : passionné de football et de photographie
+**[Code et notebook](https://github.com/Mbarki0/Private_ucl_rag)** · [Démo vidéo](https://github.com/Mbarki0/Private_ucl_rag#uefa-champions-league-rag-assistant)
 
----
+![Pipeline du notebook. Le PDF uefa.pdf est indexé dans ChromaDB. Zephyr utilise les passages retrouvés pour répondre dans Gradio.](assets/pipeline-rag.svg)
 
-## Stack Technique
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
+  <img src="assets/terrain-light.svg" width="100%" alt="Le nom M’Barki se dessine sur les lignes d’un terrain de football.">
+</picture>
 
-<div align="center">
+### Chat distribué en C et Java
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+Un serveur TCP multithreadé en C gère les conversations en temps réel, tandis qu’un service Java RMI gère les comptes. Les deux services illustrent des modes de communication différents dans un même projet.
 
-### Moteur de Recherche Sémantique & Vectoriel
-Projet de groupe déployé sur le réseau privé d'une entreprise partenaire (plusieurs machines, jeux de données distincts). Développement Full-Stack et conception du moteur d'indexation et de recherche vectorielle optimisée sous PostgreSQL.
+**[Code et architecture](https://github.com/Mbarki0/chat-system-rmi-sockets)**
 
-`PHP` `PostgreSQL` `HTML/CSS` `Architecture distribuée`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/relais-dark.svg">
+  <img src="assets/relais-light.svg" width="100%" alt="Les lettres de M’Barki se dessinent comme des routes entre des nœuds réseau.">
+</picture>
 
-</td>
-<td width="50%" valign="top">
+### Hématologie et gestion des dossiers patients
 
-### Chat Multi-Utilisateurs (Client-Serveur)
-Système de chat multi-utilisateurs temps réel sous Linux, respectant les principes des architectures logicielles distribuées. Implémentation de la programmation concurrente (Multithreading) et des communications réseau (Sockets TCP/UDP).
+Une application Symfony qui réunit un atlas cellulaire consultable, des quiz pédagogiques et un espace de gestion des dossiers patients avec des droits d’accès par rôle.
 
-`Java` `C` `Multithreading` `Sockets` `Systèmes distribués` `Linux`
+**[Code et fonctionnalités](https://github.com/Mbarki0/Gestion-des-donnees-medicales__Symfony-6_et_MySQL)**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### Moteur de recherche vectorielle sur PostgreSQL
 
-### Visualisation de Modèles DMN
-Application web pour visualiser des modèles décisionnels complexes (DMN), développée avec une approche stricte d'ingénierie logicielle et la mise en place de techniques de tests.
+Dans ce projet d’équipe, j’ai contribué au développement full-stack et conçu l’indexation et la recherche par similarité sur PostgreSQL. Le système a été déployé sur plusieurs machines du réseau privé d’une entreprise partenaire.
 
-`TypeScript` `HTML/CSS` `Tests` `Génie Logiciel`
+## Technologies
 
-</td>
-<td width="50%" valign="top">
-
-### Assistant IA Local & Sécurisé (RAG)
-Architecture logicielle autonome hors-cloud pour l'ingestion de documents complexes et l'interrogation sémantique. Déploiement et optimisation de modèles d'IA générative en local.
-
-`Python` `LangChain` `ChromaDB` `PyTorch` `Gradio`
-
-</td>
-</tr>
-</table>
-</div>
-
----
-
-## Projets Phares
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### Moteur de Recherche Sémantique & Vectoriel
-Projet de groupe déployé sur le réseau privé d'une entreprise partenaire (plusieurs machines, jeux de données distincts). Développement Full-Stack et conception du moteur d'indexation et de recherche vectorielle optimisée sous PostgreSQL.
-
-`PHP` `PostgreSQL` `HTML/CSS` `Architecture distribuée`
-
-</td>
-<td width="50%" valign="top">
-
-### Chat Multi-Utilisateurs (Client-Serveur)
-Système de chat multi-utilisateurs temps réel sous Linux, respectant les principes des architectures logicielles distribuées. Implémentation de la programmation concurrente (Multithreading) et des communications réseau (Sockets TCP/UDP).
-
-`Java` `C` `Multithreading` `Sockets` `Systèmes distribués` `Linux`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Visualisation de Modèles DMN
-Application web pour visualiser des modèles décisionnels complexes (DMN), développée avec une approche stricte d'ingénierie logicielle et la mise en place de techniques de tests.
-
-`TypeScript` `HTML/CSS` `Tests` `Génie Logiciel`
-
-</td>
-<td width="50%" valign="top">
-
-### Assistant IA Local & Sécurisé (RAG)
-Architecture logicielle autonome hors-cloud pour l'ingestion de documents complexes et l'interrogation sémantique. Déploiement et optimisation de modèles d'IA générative en local.
-
-`Python` `LangChain` `ChromaDB` `PyTorch` `Gradio`
-
-</td>
-</tr>
-</table>
-
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mbarki0&style=flat-square&color=brightgreen" />
-</p>
+PHP / Symfony · TypeScript · PostgreSQL · C / Java · Python / LangChain

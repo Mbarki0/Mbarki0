@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="275" viewBox="0 0 1000 275" role="img" aria-labelledby="title">
+  <title id="title">Mohammed M’Barki — Lignes de terrain</title>
+  <style>
+    .stroke { animation: trace 1.55s cubic-bezier(.22,.75,.32,1) calc(var(--i) * 90ms) both; }
+    @keyframes trace { from { stroke-dasharray: 0 1.01; } to { stroke-dasharray: 1.01 0; } }
+    @media (prefers-reduced-motion: reduce) { .stroke { animation: none; } }
+  </style>
+  <rect width="1000" height="275" rx="12" fill="#101C21"/>
+  <g fill="none" stroke="#48636A" stroke-width="1.5"><rect x="27" y="23" width="946" height="229" rx="8"/><path d="M500 23V252M27 89H178V186H27M973 89H822V186H973"/><circle cx="500" cy="137.5" r="68"/></g>
+  <g transform="translate(221 83) scale(1.23)" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#AAEF79" stroke-width="7" opacity=".68"><path d="M0 94V0L29 37L58 0V94" pathLength="1" class="stroke" style="--i:0"/><path d="M75 5H84L77 20" pathLength="1" class="stroke" style="--i:1"/><path d="M103 94V0H130Q154 0 154 23T130 47H103H134Q159 47 159 71T134 94Z" pathLength="1" class="stroke" style="--i:2"/><path d="M179 94L208 0L237 94M189 64H226" pathLength="1" class="stroke" style="--i:3"/><path d="M258 94V0H286Q313 0 313 24T286 48H258M282 48L314 94" pathLength="1" class="stroke" style="--i:4"/><path d="M339 0V94M393 0L339 61M358 40L398 94" pathLength="1" class="stroke" style="--i:5"/><path d="M418 0H455M436 0V94M418 94H455" pathLength="1" class="stroke" style="--i:6"/></g><g stroke="#EAF8EA" stroke-width="2.8"><path d="M0 94V0L29 37L58 0V94" pathLength="1" class="stroke" style="--i:0"/><path d="M75 5H84L77 20" pathLength="1" class="stroke" style="--i:1"/><path d="M103 94V0H130Q154 0 154 23T130 47H103H134Q159 47 159 71T134 94Z" pathLength="1" class="stroke" style="--i:2"/><path d="M179 94L208 0L237 94M189 64H226" pathLength="1" class="stroke" style="--i:3"/><path d="M258 94V0H286Q313 0 313 24T286 48H258M282 48L314 94" pathLength="1" class="stroke" style="--i:4"/><path d="M339 0V94M393 0L339 61M358 40L398 94" pathLength="1" class="stroke" style="--i:5"/><path d="M418 0H455M436 0V94M418 94H455" pathLength="1" class="stroke" style="--i:6"/></g></g>
+  <g fill="#9EB6B5" font-family="ui-monospace, monospace" font-size="17" letter-spacing="3">
+    <text x="222" y="62">MOHAMMED</text>
+    <text x="221" y="230">LIGNES DE TERRAIN</text>
+  </g>
+  <circle cx="780" cy="56" r="5" fill="#AAEF79"/>
+</svg>

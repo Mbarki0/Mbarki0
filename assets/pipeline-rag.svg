@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title">
+  <title id="title">Du PDF de l’UEFA à la réponse dans Gradio</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1L8 5L1 9" fill="none" stroke="#a8e781" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="230" rx="12" fill="#142a2c"/>
+  <g fill="none" stroke="#a8e781" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M221 108H298"/><path d="M459 108H536"/><path d="M697 108H774"/>
+  </g>
+  <g fill="#a8e781">
+    <circle cx="140" cy="108" r="8"/><circle cx="379" cy="108" r="8"/>
+    <circle cx="617" cy="108" r="8"/><circle cx="856" cy="108" r="8"/>
+  </g>
+  <g fill="#f2f8ee" font-family="system-ui, sans-serif" font-size="37" font-weight="680" text-anchor="middle">
+    <text x="140" y="78">uefa.pdf</text><text x="379" y="78">ChromaDB</text>
+    <text x="617" y="78">Zephyr</text><text x="856" y="78">Gradio</text>
+  </g>
+  <g fill="#bfcbc3" font-family="system-ui, sans-serif" font-size="28" text-anchor="middle">
+    <text x="140" y="162">Document</text><text x="379" y="162">Recherche</text>
+    <text x="617" y="162">Génération</text><text x="856" y="162">Réponse</text>
+  </g>
+</svg>
